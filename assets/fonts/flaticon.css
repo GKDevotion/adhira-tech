@@ -1,0 +1,78 @@
+@font-face {
+  font-family: "flaticon";
+  src: url("./flaticon.ttf?8329fcb92a23fe85d31a47db4c583ce0") format("truetype"), url("./flaticon.woff?8329fcb92a23fe85d31a47db4c583ce0") format("woff"), url("./flaticon.woff2?8329fcb92a23fe85d31a47db4c583ce0") format("woff2"), url("./flaticon.eot?8329fcb92a23fe85d31a47db4c583ce0#iefix") format("embedded-opentype"), url("./flaticon.svg?8329fcb92a23fe85d31a47db4c583ce0#flaticon") format("svg");
+}
+i[class^=flaticon-]:before, i[class*=" flaticon-"]:before {
+  font-family: flaticon !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-content:before {
+  content: "\f101";
+}
+
+.flaticon-pie-chart:before {
+  content: "\f102";
+}
+
+.flaticon-customer:before {
+  content: "\f103";
+}
+
+.flaticon-idea:before {
+  content: "\f104";
+}
+
+.flaticon-update:before {
+  content: "\f105";
+}
+
+.flaticon-avatar:before {
+  content: "\f106";
+}
+
+.flaticon-lamp:before {
+  content: "\f107";
+}
+
+.flaticon-settings:before {
+  content: "\f108";
+}
+
+.flaticon-play:before {
+  content: "\f109";
+}
+
+.flaticon-whatsapp:before {
+  content: "\f10a";
+}
+
+.flaticon-snapchat:before {
+  content: "\f10b";
+}
+
+.flaticon-twitter:before {
+  content: "\f10c";
+}
+
+.flaticon-security:before {
+  content: "\f10d";
+}
+
+.flaticon-bell:before {
+  content: "\f10e";
+}
+
+.flaticon-driver-license-1:before {
+  content: "\f10f";
+}
+
+.flaticon-cloud-computing:before {
+  content: "\f110";
+}/*# sourceMappingURL=flaticon.css.map */
