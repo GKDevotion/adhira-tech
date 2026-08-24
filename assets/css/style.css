@@ -528,13 +528,13 @@ a.meanmenu-reveal {
   transform: translateY(-50%);
 }
 .main-nav nav .navbar-nav .nav-item .dropdown-menu li a::before {
-  content: "+";
+  /* content: "+"; */
   font-size: 0px;
   color: var(--mainColor);
   transition: 0.2s ease;
   position: absolute;
   top: 50%;
-  left: 10px;
+  /* left: 10px; */
   transform: translateY(-50%);
   z-index: 99;
 }
