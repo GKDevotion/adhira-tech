@@ -91,7 +91,7 @@
         <!-- partner area end -->
 
         <!-- service area start -->
-        <div class="service pb-100 pt-100">
+        <div class="service pt-100">
             <div class="container">
 
                 <div class="default-section-title default-section-title-middle">
