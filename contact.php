@@ -43,60 +43,125 @@ include_once('elements/header.php');
 
                     <?php endif; ?>
                     
-                    <form id="contactForm" action="send-mail.php" method="POST">
+                    <form id="contactForm">
 
                         <div class="row">
 
                             <div class="col-md-6 col-sm-6 col-12">
+
                                 <div class="form-group">
-                                    <input type="text" name="name" class="form-control" placeholder="Name" id="name" required data-error="Please enter your name">
+
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        class="form-control"
+                                        placeholder="Name"
+                                        id="name"
+                                        required
+                                    >
+
                                     <div class="help-block with-errors"></div>
+
                                 </div>
+
                             </div>
+
 
                             <div class="col-md-6 col-sm-6 col-12">
+
                                 <div class="form-group">
 
-                                    <input type="email" name="email" class="form-control" placeholder="Email" id="email" required data-error="Please enter your Email">
+                                    <input
+                                        type="email"
+                                        name="email"
+                                        class="form-control"
+                                        placeholder="Email"
+                                        id="email"
+                                        required
+                                    >
+
                                     <div class="help-block with-errors"></div>
 
                                 </div>
+
                             </div>
+
 
                             <div class="col-md-6 col-sm-6 col-12">
+
                                 <div class="form-group">
 
-                                    <input type="text" name="phone_number" class="form-control" placeholder="Phone Number" id="phone_number" required data-error="Please enter your phone number">
+                                    <input
+                                        type="text"
+                                        name="phone_number"
+                                        class="form-control"
+                                        placeholder="Phone Number"
+                                        id="phone_number"
+                                        required
+                                    >
+
                                     <div class="help-block with-errors"></div>
 
                                 </div>
+
                             </div>
+
 
                             <div class="col-md-6 col-sm-6 col-12">
+
                                 <div class="form-group">
 
-                                    <input type="text" name="msg_subject" class="form-control" placeholder="Subject" id="msg_subject" required data-error="Please enter your subject">
+                                    <input
+                                        type="text"
+                                        name="msg_subject"
+                                        class="form-control"
+                                        placeholder="Subject"
+                                        id="msg_subject"
+                                        required
+                                    >
+
                                     <div class="help-block with-errors"></div>
 
                                 </div>
+
                             </div>
+
 
                             <div class="col-md-12 col-sm-12 col-12">
+
                                 <div class="form-group">
 
-                                    <textarea name="message" id="message" class="form-control" placeholder="Your Messages.." cols="30" rows="5" required data-error="Please enter your message"></textarea>
+                                    <textarea
+                                        name="message"
+                                        id="message"
+                                        class="form-control"
+                                        placeholder="Your Messages.."
+                                        rows="5"
+                                        required
+                                    ></textarea>
+
                                     <div class="help-block with-errors"></div>
 
                                 </div>
+
                             </div>
+
 
                             <div class="col-md-12 col-sm-12 col-12">
 
-                                <button class="default-button" type="submit" id="submitButton">
+                                <button
+                                    class="default-button"
+                                    type="submit"
+                                    id="submitButton"
+                                >
                                     <span>Send Message</span>
                                 </button>
-                                <div id="msgSubmit" class="h6 text-center hidden"></div>
-                                <div class="clearfix"></div>
+
+                                <div
+                                    id="msgSubmit"
+                                    class="h6 text-center"
+                                ></div>
+
                             </div>
 
                         </div>
@@ -144,6 +209,90 @@ include_once('elements/header.php');
 </div>
 <!-- contact card area end -->
 
+<script>
+    $(document).ready(function () {
+
+    $('#contactForm').on('submit', function (e) {
+
+        e.preventDefault();
+
+        var form = this;
+
+        var submitButton = $('#submitButton');
+
+        var messageBox = $('#msgSubmit');
+
+
+        // Disable button
+        submitButton.prop('disabled', true);
+
+        submitButton.find('span').text('Sending...');
+
+
+        $.ajax({
+
+            type: 'POST',
+
+            url: 'assets/php/form-process.php',
+
+            data: $(form).serialize(),
+
+            dataType: 'json',
+
+            success: function (response) {
+
+                if (response.success) {
+
+                    messageBox
+                        .removeClass('text-danger')
+                        .addClass('text-success')
+                        .html(response.message)
+                        .show();
+
+
+                    // Reset form
+                    form.reset();
+
+                } else {
+
+                    messageBox
+                        .removeClass('text-success')
+                        .addClass('text-danger')
+                        .html(response.message)
+                        .show();
+
+                }
+
+            },
+
+
+            error: function (xhr) {
+
+                console.log('Form Error:', xhr.responseText);
+
+                messageBox
+                    .removeClass('text-success')
+                    .addClass('text-danger')
+                    .html('Something went wrong. Please try again.')
+                    .show();
+
+            },
+
+
+            complete: function () {
+
+                submitButton.prop('disabled', false);
+
+                submitButton.find('span').text('Send Message');
+
+            }
+
+        });
+
+    });
+
+});
+</script>
 <?php
 include_once('elements/footer.php');
 ?>
