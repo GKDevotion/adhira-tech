@@ -43,7 +43,7 @@ include_once('elements/header.php');
 
                     <?php endif; ?>
                     
-                    <form id="contactForm">
+                    <form action="contact-submit.php" id="contact-form" method="POST">
 
                         <div class="row">
 
@@ -167,6 +167,7 @@ include_once('elements/header.php');
                         </div>
 
                     </form>
+                    
                 </div>
             </div>
             <div class="col-lg-4">
