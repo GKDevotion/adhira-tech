@@ -26,7 +26,6 @@
         <link rel="stylesheet" href="assets/css/style.css">
         <link rel="stylesheet" href="assets/css/dark-mode.css">
         <link rel="stylesheet" href="assets/css/responsive.css">
-
       
     </head>
     <body> 
