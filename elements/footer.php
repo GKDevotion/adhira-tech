@@ -24,7 +24,7 @@
                             <div class="footer-content-card">
                                 <i class="fas fa-map-marker-alt"></i>
                                 <h5>Location:</h5>
-                                <p><a href="https://goo.gl/maps/LFFvE4dNnyq67gGeA">2976 Sunrise Avenue, Las Vegas, USA</a></p>
+                                <p><a href="https://maps.app.goo.gl/fbGfBoQx9s12sU6X8">Office - 675, Al barsha First building (373-408), Al barsha First, Dubai , UAE</a></p>
                             </div>
                             <div class="footer-content-card">
                                 <i class="fas fa-envelope"></i>
@@ -70,7 +70,7 @@
         <!--=== Copyright Area Start ===-->
         <div class="copyright bg-f9faff">
             <div class="container">
-                <p>&copy; Copyright<script data-cfasync="false" src="assets/js/email-decode.min.js"></script><script>document.write(new Date().getFullYear())</script>. All Rights Reserved By <a target="_blank" href="javascript:void();">Adhira Tech</a></p>
+                <p>&copy; Copyright<script data-cfasync="false" src="assets/js/email-decode.min.js"></script><script>document.write(new Date().getFullYear())</script>. All Rights Reserved By <a href="javascript:void(0);">Adhira Tech</a></p>
             </div>
         </div>
         <!--=== Copyright Area End ===-->

@@ -9,7 +9,7 @@
                             <ul>
                                 <li><i class="fas fa-phone-alt"></i> <a href="tel:+971 581497003">+971 581497003</a></li>
                                 <li><i class="fas fa-clock"></i> Mon To Fri 9:00am To 6:00pm</li>
-                                <li><i class="fas fa-map-marker-alt"></i> <a href="https://goo.gl/maps/LFFvE4dNnyq67gGeA">2976 Sunrise Avenue, Las Vegas, USA</a></li>
+                                <li><i class="fas fa-map-marker-alt"></i> <a href="https://goo.gl/maps/LFFvE4dNnyq67gGeA">Office - 675, Al barsha First building (373-408), Al barsha First, Dubai , UAE</a></li>
                             </ul>
                         </div>
                     </div>
