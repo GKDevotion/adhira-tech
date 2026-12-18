@@ -5,6 +5,9 @@
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <!--=== Title & Favicon ===-->
+        <title>Adhira Tech | IT Solutions, Software Development & SaaS</title>
+        <link rel="icon" type="image/png" href="assets/images/fav-icon.png">
 
         <!-- Link of CSS files -->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  
@@ -24,9 +27,7 @@
         <link rel="stylesheet" href="assets/css/dark-mode.css">
         <link rel="stylesheet" href="assets/css/responsive.css">
 
-        <!--=== Title & Favicon ===-->
-        <title>Adhira Tech- IT & SaaS Business Startup HTML Template</title>
-        <link rel="icon" type="image/png" href="assets/images/fav-icon.png">
+      
     </head>
     <body> 
  
